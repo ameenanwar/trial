@@ -8,8 +8,9 @@ app.get('/', (req, res) => {
 });
 
 app.get('/about', (req, res) => {
-    res.send('This is my Express server');
+    res.send('This is our Express server');
 });
+
 
 app.listen(3000, () => {
     console.log('Server running on port 3000');
