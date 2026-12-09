@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/about', (req, res) => {
-    res.send('This is our Express server');
+    res.send('This is amens Express server');
 });
 
 
